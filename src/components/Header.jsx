@@ -1,9 +1,10 @@
 function Header() {
   return (
     <div>
-      <h1>Student Dashboard</h1>
-      <p>Score Management System</p>
+      <h1>Performance Dashboard</h1>
+      <p>Manage Scores Easily</p>
     </div>
   );
 }
+
 export default Header;
